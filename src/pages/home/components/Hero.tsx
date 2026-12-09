@@ -139,8 +139,8 @@ export default function Hero() {
             {[
               { value: "100%", label: "Privado e offline-first", check: true },
               { value: "0", label: "Anúncios ou rastreamento", check: true },
-              { value: "4", label: "Níveis de resumo (semana a personalizado)", check: true },
-              { value: "QR", label: "Sincronização anónima entre dispositivos", check: true },
+              { value: "Excel", label: "Exporta os dados para análise detalhada", check: true },
+              { value: "QR Code", label: "Sincronização anónima entre dispositivos", check: true },
             ].map((stat) => (
               <div
                 key={stat.label}
