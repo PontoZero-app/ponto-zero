@@ -68,7 +68,7 @@ export default function Hero() {
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full bg-primary-100 text-primary-800 text-xs font-semibold px-3.5 py-1.5 mb-5">
               <span className="w-1.5 h-1.5 rounded-full bg-primary-500" />
-              App de controlo financeiro · 100% offline
+              App de controlo financeiro · Offline-first
             </span>
           </Reveal>
 
@@ -137,10 +137,10 @@ export default function Hero() {
         <Reveal>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {[
-              { value: "100%", label: "Offline e privado", check: true },
+              { value: "100%", label: "Privado e offline-first", check: true },
               { value: "0", label: "Anúncios ou rastreamento", check: true },
               { value: "4", label: "Níveis de resumo (semana a personalizado)", check: true },
-              { value: "€", label: "Multi-moeda configurável", check: true },
+              { value: "QR", label: "Sincronização anónima entre dispositivos", check: true },
             ].map((stat) => (
               <div
                 key={stat.label}

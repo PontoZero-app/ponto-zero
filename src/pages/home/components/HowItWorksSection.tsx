@@ -17,7 +17,7 @@ export default function HowItWorksSection() {
               Simples em três passos
             </h2>
             <p className="mt-4 text-base text-foreground-600">
-              Sem automatismos confusos. Sem sincronizações externas. Só clareza.
+              Sem automatismos confusos. Sem ligações a bancos. Só clareza.
             </p>
           </div>
         </Reveal>

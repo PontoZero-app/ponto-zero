@@ -25,7 +25,7 @@ export default function SolutionSection() {
               </h2>
               <p className="mt-5 text-base md:text-lg text-foreground-600 leading-relaxed max-w-xl">
                 O Ponto Zero mostra a tua situação financeira real num só lugar. Podes acompanhar
-                tudo o que importa, sem ligação a bancos e sem sincronizações externas.
+                tudo o que importa, sem ligação a bancos e sem necessidade de criar conta.
               </p>
             </Reveal>
 
@@ -33,7 +33,7 @@ export default function SolutionSection() {
               <div className="mt-8 inline-flex items-center gap-3 rounded-lg bg-secondary-100 px-4 py-3">
                 <WifiOff className="w-5 h-5 text-secondary-800" />
                 <span className="text-sm font-medium text-secondary-900">
-                  Sem ligação a bancos · Sem sincronizações externas
+                  Sem ligação a bancos · Offline-first
                 </span>
               </div>
             </Reveal>

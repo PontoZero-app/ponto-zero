@@ -118,7 +118,7 @@ export const appInsideAreas = [
     name: "Definições",
     tagline: "A app à tua maneira",
     description:
-      "Plano & Premium, Tema, Exportar Excel, Personalizar ícones, Segurança, Contas, Categorias, Dados & Backup, Moedas e Tuturial — tudo configurável sem complicações.",
+      "Plano & Premium, Tema, Exportar Excel, Personalizar ícones, Segurança, Sincronização, Contas, Categorias, Dados & Backup, Moedas e Tutorial — tudo configurável sem complicações.",
     screens: [
       {
         title: "Definições",
@@ -130,7 +130,7 @@ export const appInsideAreas = [
         title: "Definições",
         image: "/imagens_definicoes/definicoes_2.webp",
         imageAlt:
-          "Ecrã de Definições do Ponto Zero com as opções Contas, Categorias, Dados & Backup, Moedas e Tutorial, com a barra de navegação inferior",
+          "Ecrã de Definições do Ponto Zero com as opções Sincronização, Contas, Categorias, Dados & Backup, Moedas e Tutorial, com a barra de navegação inferior",
       },
     ],
   },
@@ -150,12 +150,12 @@ export const controlCards = [
   {
     icon: "piggy",
     title: "Património",
-    description: "Acompanha poupanças e a evolução financeira ao longo do tempo.",
+    description: "Acompanha poupanças, empréstimos e a evolução financeira ao longo do tempo.",
   },
   {
-    icon: "debts",
-    title: "Dívidas",
-    description: "Controla empréstimos e acompanha o progresso do pagamento.",
+    icon: "refresh",
+    title: "Sincronização",
+    description: "Partilha os teus dados entre telemóveis por QR Code, sem criar contas.",
   },
   {
     icon: "chart",
@@ -167,8 +167,8 @@ export const controlCards = [
 export const mainFeatures = [
   { icon: "zap", title: "Registo rápido", description: "Adiciona movimentos em poucos segundos, sem burocracia." },
   { icon: "chart", title: "Resumos financeiros", description: "Vê o teu panorama por mês, semana, ano ou período à escolha." },
-  { icon: "piggy", title: "Gestão de património", description: "Segue as tuas poupanças e a evolução do teu dinheiro." },
-  { icon: "debts", title: "Gestão de empréstimos", description: "Controla dívidas e o progresso de cada pagamento." },
+  { icon: "piggy", title: "Gestão de património", description: "Acompanha a evolução das tuas poupanças e empréstimos." },
+  { icon: "refresh", title: "Sincronização", description: "Partilha dados entre telemóveis por QR Code, sem contas nem emails." },
   { icon: "backup", title: "Backups", description: "Guarda cópias de segurança manuais ou automáticas." },
   { icon: "shield", title: "Segurança", description: "Proteção com PIN e biometria para os teus dados." },
   { icon: "palette", title: "Personalização", description: "Tema, ícones e moedas ao teu gosto." },
@@ -178,7 +178,7 @@ export const faqs = [
   {
     question: "A app liga ao banco?",
     answer:
-      "Não. O Ponto Zero nunca se liga a bancos nem faz sincronizações externas. Introduzes os teus movimentos manualmente e manténs o controlo total.",
+      "Não. O Ponto Zero nunca se liga a bancos. Introduzes os teus movimentos manualmente e manténs o controlo total.",
   },
   {
     question: "Posso perder dados?",
@@ -191,9 +191,14 @@ export const faqs = [
       "Sim. O Ponto Zero foi desenhado para funcionar totalmente offline. Não precisa de internet para registar movimentos nem para consultar resumos.",
   },
   {
+    question: "Posso usar a app em mais do que um telemóvel (ex.: casal ou família)?",
+    answer:
+      "Sim. Podes ligar dispositivos por QR Code sem criar contas. Um dispositivo com plano Premium cria o cofre e pode partilhar acesso em modo de edição (para quem também tem Premium) ou em modo só de leitura (gratuito para quem recebe os dados).",
+  },
+  {
     question: "É gratuita?",
     answer:
-      "Sim. A versão gratuita inclui o essencial para começares. Se quiseres, podes ativar o Premium para resumos avançados, backup automático e mais personalização.",
+      "Sim. A versão gratuita inclui o essencial para começares. Se quiseres, podes ativar o Premium para resumos avançados, backup automático, sincronização e mais personalização.",
   },
 ];
 

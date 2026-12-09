@@ -15,10 +15,10 @@ export interface PrivacySection {
   blocks: PrivacyBlock[];
 }
 
-export const privacyLastUpdated = "2026-03-09";
+export const privacyLastUpdated = "2026-12-07";
 
 export const privacyIntro =
-  "**Resumo:** A aplicação Ponto Zero funciona em modo **offline-first**. Os dados são guardados no teu dispositivo. A app **não** cria contas, **não** recolhe dados pessoais e **não** envia dados financeiros para servidores.";
+  "**Resumo:** A aplicação Ponto Zero funciona em modelo **offline-first**. Por defeito, os dados são guardados apenas no teu dispositivo. A app **não** cria contas, **não** recolhe dados pessoais e só utiliza a nuvem de forma anónima se ativares a sincronização opcional entre dispositivos.";
 
 export const privacySections: PrivacySection[] = [
   {
@@ -44,7 +44,7 @@ export const privacySections: PrivacySection[] = [
       { type: "p", text: "A aplicação **Ponto Zero** foi desenvolvida segundo os princípios de:" },
       {
         type: "bullets",
-        items: ["**Privacidade por design**", "**Minimização de dados**", "**Armazenamento local**"],
+        items: ["**Privacidade por design**", "**Minimização de dados**", "**Armazenamento local por defeito**"],
       },
       { type: "p", text: "A aplicação:" },
       {
@@ -55,8 +55,7 @@ export const privacySections: PrivacySection[] = [
           "Não solicita nome, email ou contactos",
           "Não recolhe localização",
           "Não identifica diretamente o utilizador",
-          "Não possui servidores próprios para armazenamento de dados financeiros",
-          "Não envia dados financeiros para a internet",
+          "Não envia dados financeiros por defeito (apenas se ativares a sincronização opcional)",
           "Não integra publicidade",
           "Não integra sistemas de analytics",
           "Não integra rastreadores",
@@ -76,7 +75,7 @@ export const privacySections: PrivacySection[] = [
     blocks: [
       {
         type: "p",
-        text: "Todos os dados introduzidos pelo utilizador são armazenados **exclusivamente no dispositivo**.",
+        text: "Por defeito, todos os dados introduzidos pelo utilizador são armazenados **exclusivamente no dispositivo** (com exceção da sincronização opcional descrita na secção 6).",
       },
       { type: "p", text: "Exemplos de dados guardados localmente:" },
       {
@@ -92,7 +91,7 @@ export const privacySections: PrivacySection[] = [
           "Definições de segurança (PIN e opções de biometria)",
         ],
       },
-      { type: "p", text: "O desenvolvedor **não tem acesso a estes dados**." },
+      { type: "p", text: "O desenvolvedor **não tem acesso a estes dados** nem consegue associá-los a qualquer utilizador." },
     ],
   },
   {
@@ -146,9 +145,9 @@ export const privacySections: PrivacySection[] = [
       },
       {
         type: "p",
-        text: "Nenhum dado financeiro introduzido pelo utilizador é transmitido online pelo desenvolvedor.",
+        text: "A ligação à internet apenas é utilizada caso o utilizador ative voluntariamente a **sincronização entre dispositivos**, ou ao abrir ligações externas.",
       },
-      { type: "p", text: "A aplicação pode abrir ligações externas, por exemplo para:" },
+      { type: "p", text: "Ligações externas disponíveis na app:" },
       { type: "bullets", items: ["website oficial", "páginas de suporte"] },
       {
         type: "p",
@@ -157,8 +156,32 @@ export const privacySections: PrivacySection[] = [
     ],
   },
   {
-    id: "backups",
+    id: "sincronizacao",
     number: 6,
+    title: "Sincronização entre dispositivos",
+    blocks: [
+      {
+        type: "p",
+        text: "A sincronização entre dispositivos é **100% opcional** e ativada manualmente através da leitura de um **QR Code**.",
+      },
+      {
+        type: "bullets",
+        items: [
+          "Os dados sincronizados são guardados na nuvem de forma **anónima**, associados apenas a um identificador técnico aleatório",
+          "Não existe qualquer associação a nome, email, login ou conta de utilizador",
+          "Não é possível identificar a quem pertencem os registos nem o contexto pessoal dos valores guardados",
+          "Um dispositivo com plano Premium pode criar o cofre e partilhar acesso em modo só de leitura (gratuito para quem recebe) ou em modo de leitura e escrita (Premium)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Se não ativares a sincronização, nenhum dado financeiro sai do teu dispositivo.",
+      },
+    ],
+  },
+  {
+    id: "backups",
+    number: 7,
     title: "Backups e exportação de dados",
     blocks: [
       {
@@ -203,7 +226,7 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "permissoes",
-    number: 7,
+    number: 8,
     title: "Permissões do dispositivo",
     blocks: [
       {
@@ -213,6 +236,7 @@ export const privacySections: PrivacySection[] = [
       {
         type: "bullets",
         items: [
+          "Acesso à câmara (exclusivamente para ler o QR Code ao emparelhar dispositivos na sincronização; não recolhe nem guarda fotografias ou vídeos)",
           "Acesso ao armazenamento (para exportação ou importação de backups)",
           "Utilização de biometria (quando ativada pelo utilizador)",
         ],
@@ -229,12 +253,12 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "retencao",
-    number: 8,
+    number: 9,
     title: "Retenção dos dados",
     blocks: [
       {
         type: "p",
-        text: "Os dados permanecem armazenados no dispositivo até que o utilizador:",
+        text: "Os dados locais permanecem armazenados no dispositivo até que o utilizador:",
       },
       {
         type: "bullets",
@@ -244,17 +268,20 @@ export const privacySections: PrivacySection[] = [
           "Desinstale a aplicação",
         ],
       },
-      { type: "p", text: "O desenvolvedor não mantém qualquer cópia externa desses dados." },
+      {
+        type: "p",
+        text: "No caso da sincronização opcional, os dados guardados na nuvem são totalmente anónimos e sem ligação à identidade do utilizador.",
+      },
     ],
   },
   {
     id: "direitos-rgpd",
-    number: 9,
+    number: 10,
     title: "Direitos do utilizador (RGPD)",
     blocks: [
       {
         type: "p",
-        text: "Como os dados permanecem apenas no dispositivo do utilizador, os direitos previstos no RGPD podem ser exercidos diretamente na aplicação:",
+        text: "Como os dados permanecem sob controlo do utilizador (e sem associação a identidade pessoal na sincronização opcional), os direitos previstos no RGPD podem ser exercidos diretamente na aplicação:",
       },
       {
         type: "bullets",
@@ -269,7 +296,7 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "criancas",
-    number: 10,
+    number: 11,
     title: "Crianças",
     blocks: [
       { type: "p", text: "A aplicação não recolhe dados pessoais." },
@@ -281,7 +308,7 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "premium",
-    number: 11,
+    number: 12,
     title: "Funcionalidades Premium",
     blocks: [
       { type: "p", text: "Algumas funcionalidades podem estar disponíveis mediante pagamento." },
@@ -303,7 +330,7 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "limitacao",
-    number: 12,
+    number: 13,
     title: "Limitação importante",
     blocks: [
       { type: "p", text: "O **Ponto Zero** é uma ferramenta de organização financeira pessoal." },
@@ -325,7 +352,7 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "alteracoes",
-    number: 13,
+    number: 14,
     title: "Alterações a esta política",
     blocks: [
       { type: "p", text: "Esta Política de Privacidade pode ser atualizada para refletir:" },
@@ -341,7 +368,7 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "contacto",
-    number: 14,
+    number: 15,
     title: "Contacto",
     blocks: [
       { type: "p", text: "Para questões relacionadas com privacidade:" },
@@ -356,7 +383,7 @@ export const privacySections: PrivacySection[] = [
   },
   {
     id: "aceitacao",
-    number: 15,
+    number: 16,
     title: "Aceitação",
     blocks: [
       {

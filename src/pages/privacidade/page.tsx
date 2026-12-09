@@ -10,7 +10,7 @@ export default function PrivacidadePage() {
     <InfoPage
       eyebrow="Legal"
       title="Política de Privacidade"
-      intro="A tua privacidade é a base do Ponto Zero. Toda a informação financeira permanece apenas no teu dispositivo — tu és o único dono dos teus dados."
+      intro="A tua privacidade é a base do Ponto Zero. Por defeito, toda a informação financeira permanece apenas no teu dispositivo, com sincronização opcional e anónima — tu és o único dono dos teus dados."
     >
       <div className="space-y-8">
         <Reveal>

@@ -4,7 +4,7 @@ import Reveal from "@/components/base/Reveal";
 const privacyPoints = [
   { icon: UserX, label: "Não cria contas" },
   { icon: Database, label: "Não recolhe dados pessoais" },
-  { icon: CloudOff, label: "Não envia dados para servidores" },
+  { icon: CloudOff, label: "Offline-first (nuvem só se ativares)" },
   { icon: Megaphone, label: "Não utiliza publicidade" },
   { icon: Radar, label: "Não utiliza rastreamento" },
 ];
@@ -26,8 +26,8 @@ export default function PrivacySection() {
                 Privacidade primeiro
               </h2>
               <p className="mt-5 text-base md:text-lg text-background-200/85 leading-relaxed max-w-lg">
-                Toda a informação financeira permanece apenas no teu dispositivo. Sem contas, sem
-                servidores e sem rastreamento — <strong className="text-background-50 font-semibold">tu és o único dono dos teus dados</strong>.
+                Por defeito, toda a informação financeira permanece apenas no teu dispositivo. Sem contas,
+                sem rastreamento e com sincronização opcional anónima — <strong className="text-background-50 font-semibold">tu és o único dono dos teus dados</strong>.
               </p>
             </Reveal>
           </div>

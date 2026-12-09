@@ -271,6 +271,33 @@ export const featureSections: FeatureSectionData[] = [
     ],
   },
   {
+    id: "sincronizacao",
+    title: "Sincronização entre dispositivos",
+    icon: "refresh",
+    blocks: [
+      {
+        type: "p",
+        text: "O Ponto Zero permite partilhar a vida financeira entre dispositivos através de **QR Code**, sem criar contas, logins ou associar emails e nomes.",
+      },
+      { type: "p", text: "Modos disponíveis:" },
+      {
+        type: "bullets",
+        items: [
+          "Modo só de leitura — gratuito para quem recebe os dados, desde que emparelhado com um dispositivo com plano Premium",
+          "Modo leitura e escrita — permite a ambos os dispositivos registar, editar e apagar movimentos (requer Premium)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Mesmo com a sincronização ativa, podes registar movimentos sem internet — os dados são atualizados automaticamente assim que voltares a ter ligação.",
+      },
+      {
+        type: "p",
+        text: "Os dados sincronizados são guardados na nuvem de forma anónima, sem qualquer associação a identidade pessoal, mantendo a privacidade da tua organização financeira.",
+      },
+    ],
+  },
+  {
     id: "exportacao",
     title: "Exportação de dados",
     icon: "export",
@@ -280,7 +307,10 @@ export const featureSections: FeatureSectionData[] = [
         text: "A aplicação inclui funcionalidades de exportação para facilitar o acesso e a preservação da informação.",
       },
       { type: "p", text: "Dependendo da versão da app, isto pode incluir:" },
-      { type: "bullets", items: ["exportação de backup", "exportação Excel (Premium)"] },
+      {
+        type: "bullets",
+        items: ["exportação de backup", "exportação Excel (Premium)"],
+      },
       {
         type: "p",
         text: "Isto permite manter cópias de segurança e utilizar os dados fora da aplicação quando necessário.",
@@ -325,7 +355,7 @@ export const featureSections: FeatureSectionData[] = [
         type: "bullets",
         items: [
           "as funcionalidades principais não dependem de internet",
-          "os dados permanecem no dispositivo",
+          "por defeito, os dados permanecem apenas no dispositivo (com sincronização opcional e anónima entre dispositivos)",
           "a aplicação não precisa de ligação bancária para funcionar",
         ],
       },
@@ -378,6 +408,7 @@ export const featureSections: FeatureSectionData[] = [
           "backup manual",
           "restauro de backup",
           "proteção por PIN",
+          "sincronização em modo só de leitura (recebe dados de um dispositivo Premium)",
         ],
       },
       { type: "p", text: "**No Premium:**" },
@@ -392,6 +423,7 @@ export const featureSections: FeatureSectionData[] = [
           "biometria",
           "tema escuro / modo do sistema",
           "personalização de ícones",
+          "sincronização entre dispositivos por QR Code (criar cofre e gerir em leitura ou leitura e escrita)",
         ],
       },
       {

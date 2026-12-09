@@ -27,7 +27,7 @@ export const supportSections: SupportSection[] = [
         id: "perdi-dados",
         question: "Perdi os meus dados",
         blocks: [
-          { type: "p", text: "Os dados são guardados **apenas no dispositivo**." },
+          { type: "p", text: "Por defeito, os dados são guardados **apenas no dispositivo**." },
           { type: "p", text: "Se os dados desapareceram, as causas mais comuns são:" },
           {
             type: "bullets",
@@ -39,7 +39,7 @@ export const supportSections: SupportSection[] = [
           },
           {
             type: "p",
-            text: "Se tiveres um **backup**, podes restaurar os dados. Sem backup, infelizmente não é possível recuperar a informação.",
+            text: "Se tiveres um **backup** (ou a **sincronização** ativa num segundo dispositivo), podes recuperar os dados. Sem backup nem sincronização, infelizmente não é possível recuperar a informação.",
           },
         ],
       },
@@ -49,9 +49,9 @@ export const supportSections: SupportSection[] = [
         blocks: [
           {
             type: "p",
-            text: "Para transferir os dados para um novo dispositivo é necessário ter um **backup**.",
+            text: "Para transferir os dados para um novo dispositivo podes utilizar um **backup** ou, se usares a funcionalidade de **sincronização**, emparelhar o novo telemóvel por QR Code.",
           },
-          { type: "p", text: "Passos recomendados:" },
+          { type: "p", text: "Passos recomendados com backup:" },
           {
             type: "numbers",
             items: [
@@ -60,7 +60,7 @@ export const supportSections: SupportSection[] = [
               "Restaurar o backup na aplicação",
             ],
           },
-          { type: "p", text: "Sem backup, os dados não podem ser recuperados." },
+          { type: "p", text: "Sem backup nem sincronização ativa noutro dispositivo, os dados não podem ser recuperados." },
         ],
       },
       {
@@ -99,6 +99,7 @@ export const supportSections: SupportSection[] = [
               "Reiniciar o dispositivo",
               "Atualizar a aplicação",
               "Verificar espaço de armazenamento disponível",
+              "Reinstalar novamente a aplicação",
               "Atualizar o sistema operativo",
             ],
           },
@@ -114,7 +115,7 @@ export const supportSections: SupportSection[] = [
             type: "bullets",
             items: [
               "o dispositivo suporta biometria",
-              "tens impressão digital ou reconhecimento facial configurado",
+              "tens impressão digital configurada",
               "o PIN está ativo na aplicação",
             ],
           },
@@ -174,6 +175,97 @@ export const supportSections: SupportSection[] = [
               "armazenamento interno",
               "localização escolhida pelo utilizador durante a exportação",
             ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "sincronizacao",
+    title: "Sincronização entre dispositivos",
+    icon: "refresh",
+    items: [
+      {
+        id: "como-funciona-sync",
+        question: "Como funciona a sincronização por QR Code?",
+        blocks: [
+          {
+            type: "p",
+            text: "A sincronização permite partilhar a tua organização financeira entre dispositivos sem criar contas nem associar emails.",
+          },
+          {
+            type: "bullets",
+            items: [
+              "Um dispositivo com plano **Premium** cria o cofre e gera um **QR Code**",
+              "O segundo dispositivo lê o QR Code para se ligar ao cofre",
+              "**Modo só de leitura:** gratuito para quem recebe os dados",
+              "**Modo leitura e escrita:** permite a ambos os telemóveis registar e editar movimentos (requer Premium)",
+            ],
+          },
+        ],
+      },
+      {
+        id: "sync-sem-internet",
+        question: "O que acontece se ficar sem internet com a sincronização ativa?",
+        blocks: [
+          {
+            type: "p",
+            text: "A aplicação continua a funcionar normalmente. Todos os registos ficam guardados no dispositivo e, assim que a ligação à internet for reposta, a app envia e recebe automaticamente os dados atualizados.",
+          },
+          {
+            type: "bullets",
+            items: [
+              "**Modo leitura e escrita:** continuas a registar movimentos normalmente; a app guarda-os localmente e envia-os automaticamente assim que voltares a ter ligação",
+              "**Modo só de leitura:** consegues consultar os últimos dados sincronizados e vês um aviso de que estás offline até voltares a ter internet",
+            ],
+          },
+        ],
+      },
+      {
+        id: "erro-emparelhamento-qr",
+        question: "Não consigo ler o QR Code ou emparelhar o dispositivo",
+        blocks: [
+          { type: "p", text: "Verifica os seguintes pontos:" },
+          {
+            type: "bullets",
+            items: [
+              "se a permissão da câmara está ativa para o Ponto Zero",
+              "se ambos os telemóveis têm ligação à internet no momento do emparelhamento",
+              "se o dispositivo principal que criou o cofre tem o plano Premium ativo",
+            ],
+          },
+        ],
+      },
+      {
+        id: "sync-nao-atualiza",
+        question: "A sincronização bloqueou ou deixou de atualizar",
+        blocks: [
+          {
+            type: "p",
+            text: "Se os movimentos não estiverem a atualizar entre dispositivos, tenta os seguintes passos:",
+          },
+          {
+            type: "numbers",
+            items: [
+              "Confirmar que ambos os dispositivos têm ligação à internet estável",
+              "Fechar e voltar a abrir a aplicação",
+              "Aceder a Definições > Sincronização e verificar o estado da ligação",
+              "Se o problema continuar, desligar a sincronização em ambos os dispositivos e voltar a emparelhar por QR Code",
+            ],
+          },
+          {
+            type: "p",
+            text: "Nota: em modo de leitura e escrita, os registos feitos sem ligação ficam guardados localmente e são enviados assim que a sincronização for restabelecida.",
+          },
+        ],
+      },
+      {
+        id: "sync-privacidade",
+        question: "A sincronização é privada?",
+        blocks: [
+          {
+            type: "p",
+            text: "Sim. Os dados sincronizados são guardados na nuvem de forma **anónima**, associados apenas a um identificador técnico aleatório — sem nome, email ou conta de utilizador.",
           },
         ],
       },
@@ -272,7 +364,10 @@ export const supportSections: SupportSection[] = [
         id: "usa-internet",
         question: "A aplicação usa internet?",
         blocks: [
-          { type: "p", text: "Não. A aplicação funciona principalmente **offline**." },
+          {
+            type: "p",
+            text: "As funcionalidades principais funcionam totalmente **offline**. A internet só é necessária caso atives a sincronização entre dispositivos.",
+          },
         ],
       },
       {
@@ -281,7 +376,7 @@ export const supportSections: SupportSection[] = [
         blocks: [
           {
             type: "p",
-            text: "Não. Todos os dados são armazenados **apenas no dispositivo**.",
+            text: "Por defeito, todos os dados são armazenados **apenas no dispositivo**. Só são guardados na nuvem de forma anónima (sem nome, email ou conta) se ativares a sincronização opcional.",
           },
         ],
       },
@@ -301,11 +396,11 @@ export const supportSections: SupportSection[] = [
         blocks: [
           {
             type: "p",
-            text: "A aplicação não sincroniza dados entre dispositivos.",
+            text: "Sim. Podes sincronizar dispositivos por **QR Code** sem criar contas: um dispositivo com plano Premium cria o cofre e partilha acesso em modo só de leitura (gratuito para quem recebe) ou leitura e escrita (Premium).",
           },
           {
             type: "p",
-            text: "Para transferir dados entre dispositivos é necessário utilizar **backup e restauro**.",
+            text: "Se preferires não usar sincronização, também podes transferir dados entre dispositivos através de **backup e restauro**.",
           },
         ],
       },

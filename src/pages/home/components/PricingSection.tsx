@@ -4,7 +4,8 @@ import InstallButton from "@/components/feature/InstallButton";
 
 const freeFeatures = [
   "Registo de receitas e despesas",
-  "Contas e carteiras",
+  "Cria poupanças e empréstimos",
+  "Cria contas e carteiras",
   "Categorias personalizadas",
   "Resumos mensais",
   "Backup manual",
@@ -16,6 +17,7 @@ const premiumFeatures = [
   "Período personalizado",
   "Backup automático",
   "Exportação para Excel",
+  "Sincronização por QR Code",
   "Proteção por biometria",
   "Personalização extra",
 ];

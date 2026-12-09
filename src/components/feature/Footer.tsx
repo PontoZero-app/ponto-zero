@@ -57,8 +57,8 @@ export default function Footer() {
             <div className="flex items-start gap-3 text-sm text-background-200/80 leading-relaxed">
               <ShieldCheck className="w-5 h-5 text-accent-400 shrink-0 mt-0.5" />
               <p>
-                Os teus dados ficam apenas no teu dispositivo. Sem contas, sem servidores, sem
-                rastreamento.
+                Por defeito, os teus dados ficam apenas no teu dispositivo. Sem contas, sem
+                rastreamento e com sincronização opcional anónima.
               </p>
             </div>
           </div>

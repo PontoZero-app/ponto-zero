@@ -4,7 +4,7 @@ import Reveal from "@/components/base/Reveal";
 import { faqs } from "@/mocks/appScreens";
 
 const principles = [
-  { icon: ShieldCheck, title: "Privacidade", text: "Os dados nunca saem do teu dispositivo." },
+  { icon: ShieldCheck, title: "Privacidade", text: "Por defeito, os dados ficam no teu dispositivo (sincronização opcional e anónima)." },
   { icon: Compass, title: "Offline-first", text: "Funciona sempre, com ou sem internet." },
   { icon: Eye, title: "Decisões conscientes", text: "Visibilidade real para escolhas melhores." },
 ];

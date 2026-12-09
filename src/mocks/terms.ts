@@ -13,7 +13,7 @@ export interface TermsSection {
   blocks: TermsBlock[];
 }
 
-export const termsLastUpdated = "2026-03-09";
+export const termsLastUpdated = "2026-12-07";
 
 export const termsIntro =
   "Estes Termos e Condições regulam a utilização da aplicação **Ponto Zero**, disponibilizada por **Ricardo Santos**, Portugal (doravante designado por \"**Desenvolvedor**\"). Ao instalar, aceder ou utilizar a Aplicação, o Utilizador declara que leu, compreendeu e aceita estes Termos e Condições de Utilização.";
@@ -35,6 +35,7 @@ export const termsSections: TermsSection[] = [
           "Gestão de contas, património, poupanças e dívidas/empréstimos",
           "Resumos e indicadores de organização financeira",
           "Exportação/backup de dados",
+          "Sincronização opcional e anónima entre dispositivos (por QR Code)",
         ],
       },
       {
@@ -90,6 +91,7 @@ export const termsSections: TermsSection[] = [
           "**Inserir dados corretos** e verificar a exatidão dos registos",
           "Manter o dispositivo protegido (PIN do sistema, biometria do sistema, bloqueio de ecrã, etc.)",
           "Gerir as opções de segurança internas (ex.: **PIN** e, quando disponível, **biometria**)",
+          "Proteger o **QR Code de emparelhamento** caso ative a sincronização, evitando acessos não autorizados aos seus dados",
           "Efetuar **backups** caso pretenda conservar/restaurar dados",
         ],
       },
@@ -98,11 +100,15 @@ export const termsSections: TermsSection[] = [
   {
     id: "armazenamento",
     number: 5,
-    title: "Armazenamento local, backups e perda de dados",
+    title: "Armazenamento local, sincronização, backups e perda de dados",
     blocks: [
       {
         type: "p",
-        text: "Os dados são armazenados **localmente no dispositivo** do Utilizador. A Aplicação não mantém, por defeito, servidores próprios com dados financeiros do Utilizador.",
+        text: "Por defeito, os dados são armazenados **localmente no dispositivo** do Utilizador. A Aplicação não mantém, por defeito, servidores próprios com dados financeiros do Utilizador.",
+      },
+      {
+        type: "p",
+        text: "Caso o Utilizador ative voluntariamente a **sincronização opcional entre dispositivos**, os dados sincronizados são guardados na nuvem de forma **anónima** (sem conta, nome ou email) e dependem de ligação à internet para atualizar entre os dispositivos emparelhados.",
       },
       {
         type: "p",

@@ -15,7 +15,7 @@ export interface CookiesSection {
   blocks: CookiesBlock[];
 }
 
-export const cookiesLastUpdated = "2026-03-09";
+export const cookiesLastUpdated = "2026-12-07";
 
 export const cookiesIntro =
   "O website do **Ponto Zero** pode utilizar cookies para garantir o correto funcionamento da página e proporcionar uma experiência de navegação adequada.";
@@ -80,7 +80,7 @@ export const cookiesSections: CookiesSection[] = [
           },
           {
             type: "link",
-            text: "Todos os dados da aplicação são armazenados exclusivamente no dispositivo do utilizador, conforme descrito na ",
+            text: "Por defeito, os dados da aplicação são armazenados apenas no dispositivo do utilizador (com sincronização opcional e anónima na nuvem), conforme descrito na ",
             linkLabel: "Política de Privacidade",
             linkTo: "/privacidade",
           },
